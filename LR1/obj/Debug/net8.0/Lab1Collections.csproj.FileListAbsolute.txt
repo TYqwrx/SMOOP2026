@@ -1,0 +1,17 @@
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\bin\Debug\net8.0\firstFile.txt
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\bin\Debug\net8.0\sample_text_1.txt
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\bin\Debug\net8.0\sample_text_2.txt
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\bin\Debug\net8.0\Lab1Collections.exe
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\bin\Debug\net8.0\Lab1Collections.deps.json
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\bin\Debug\net8.0\Lab1Collections.runtimeconfig.json
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\bin\Debug\net8.0\Lab1Collections.dll
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\bin\Debug\net8.0\Lab1Collections.pdb
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\obj\Debug\net8.0\Lab1Collections.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\obj\Debug\net8.0\Lab1Collections.AssemblyInfoInputs.cache
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\obj\Debug\net8.0\Lab1Collections.AssemblyInfo.cs
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\obj\Debug\net8.0\Lab1Collections.csproj.CoreCompileInputs.cache
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\obj\Debug\net8.0\Lab1Collections.dll
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\obj\Debug\net8.0\refint\Lab1Collections.dll
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\obj\Debug\net8.0\Lab1Collections.pdb
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\obj\Debug\net8.0\Lab1Collections.genruntimeconfig.cache
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR1\obj\Debug\net8.0\ref\Lab1Collections.dll
