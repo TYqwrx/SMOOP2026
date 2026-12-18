@@ -1,0 +1,14 @@
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR2\bin\Debug\net8.0\Lab2Linq.exe
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR2\bin\Debug\net8.0\Lab2Linq.deps.json
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR2\bin\Debug\net8.0\Lab2Linq.runtimeconfig.json
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR2\bin\Debug\net8.0\Lab2Linq.dll
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR2\bin\Debug\net8.0\Lab2Linq.pdb
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR2\obj\Debug\net8.0\Lab2Linq.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR2\obj\Debug\net8.0\Lab2Linq.AssemblyInfoInputs.cache
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR2\obj\Debug\net8.0\Lab2Linq.AssemblyInfo.cs
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR2\obj\Debug\net8.0\Lab2Linq.csproj.CoreCompileInputs.cache
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR2\obj\Debug\net8.0\Lab2Linq.dll
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR2\obj\Debug\net8.0\refint\Lab2Linq.dll
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR2\obj\Debug\net8.0\Lab2Linq.pdb
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR2\obj\Debug\net8.0\Lab2Linq.genruntimeconfig.cache
+C:\Users\1pc\OneDrive\Документы\SMOOP-2026\LR2\obj\Debug\net8.0\ref\Lab2Linq.dll
