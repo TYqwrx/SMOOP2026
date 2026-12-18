@@ -1,0 +1,86 @@
+<Window x:Class="Lab7Wpf.RegistrationWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ЛР №7 - Реєстрація" Width="820" Height="720"
+        MinWidth="760" MinHeight="600" WindowStartupLocation="CenterOwner"
+        Style="{StaticResource {x:Type Window}}">
+    <Border Background="{StaticResource CardBrush}" Margin="18" Padding="20"
+            CornerRadius="8">
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <TextBlock Text="Реєстрація користувача" Style="{StaticResource Heading}"/>
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition/>
+                        <ColumnDefinition/>
+                    </Grid.ColumnDefinitions>
+                    <GroupBox Header="Особисті дані" Margin="0,0,8,0" Padding="12">
+                        <StackPanel>
+                            <TextBlock Text="Ім'я"/>
+                            <TextBox x:Name="FirstNameBox"/>
+                            <TextBlock Text="Прізвище"/>
+                            <TextBox x:Name="LastNameBox"/>
+                            <TextBlock Text="ID-номер"/>
+                            <TextBox x:Name="IdBox"/>
+                            <TextBlock Text="Дата народження"/>
+                            <DatePicker x:Name="BirthBox" Margin="0,3,0,8"
+                                        SelectedDateChanged="BirthChanged"/>
+                            <TextBlock Text="Вік"/>
+                            <TextBox x:Name="AgeBox" IsReadOnly="True"/>
+                            <TextBlock Text="Стать"/>
+                            <WrapPanel Margin="0,4,0,8">
+                                <RadioButton x:Name="MaleBox" Content="Чоловіча"
+                                             GroupName="Gender" Margin="0,0,16,0"/>
+                                <RadioButton x:Name="FemaleBox" Content="Жіноча"
+                                             GroupName="Gender"/>
+                            </WrapPanel>
+                            <TextBlock Text="Адреса"/>
+                            <TextBox x:Name="AddressBox"/>
+                            <TextBlock Text="Поштовий індекс"/>
+                            <TextBox x:Name="ZipBox"/>
+                        </StackPanel>
+                    </GroupBox>
+                    <GroupBox Grid.Column="1" Header="Обліковий запис"
+                              Margin="8,0,0,0" Padding="12">
+                        <StackPanel>
+                            <TextBlock Text="Ім'я користувача"/>
+                            <TextBox x:Name="LoginBox"/>
+                            <TextBlock Text="Електронна пошта"/>
+                            <TextBox x:Name="EmailBox"/>
+                            <TextBlock Text="Пароль"/>
+                            <PasswordBox x:Name="NewPassword"/>
+                            <TextBlock Text="Підтвердження пароля"/>
+                            <PasswordBox x:Name="ConfirmPassword"/>
+                            <TextBlock Text="Про себе"/>
+                            <TextBox x:Name="AboutBox" Height="50" AcceptsReturn="True"
+                                     TextWrapping="Wrap"/>
+                            <TextBlock Text="Підпис (введіть ім'я та прізвище)"/>
+                            <TextBox x:Name="SignatureBox"/>
+                            <WrapPanel>
+                                <Border Width="65" Height="65" BorderBrush="Gray"
+                                        BorderThickness="1" Margin="0,0,12,0">
+                                    <Image x:Name="Photo" Stretch="Uniform"/>
+                                </Border>
+                                <Button Content="Обрати фото" Click="Photo_Click"
+                                        VerticalAlignment="Center"/>
+                            </WrapPanel>
+                        </StackPanel>
+                    </GroupBox>
+                </Grid>
+                <TextBlock x:Name="Status" TextWrapping="Wrap" Margin="0,8"
+                           MinHeight="24"/>
+                <WrapPanel>
+                    <Button Content="Зареєструватися" Style="{StaticResource PrimaryButton}"
+                            Click="Save_Click" Margin="0,4,8,4"/>
+                    <Button Content="Назад" Click="Cancel_Click"/>
+                </WrapPanel>
+                <WrapPanel>
+                    <TextBlock Text="Імітація реєстрації:" VerticalAlignment="Center"
+                               Margin="0,0,8,0"/>
+                    <Button Content="Facebook" Click="Social_Click" Margin="4"/>
+                    <Button Content="Twitter" Click="Social_Click" Margin="4"/>
+                </WrapPanel>
+            </StackPanel>
+        </ScrollViewer>
+    </Border>
+</Window>
